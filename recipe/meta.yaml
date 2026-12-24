@@ -3,7 +3,7 @@
 
 package:
   name: r-rfoc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b1211db8960b482ebb516233c86b075d1a1f006a88191a72fa98babd5a8e2100
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
